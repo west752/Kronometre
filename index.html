@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Süre tutucu</title>
+<meta name="claude:search" content="Kronometre ve geri sayım aracı. Başlatma, duraklatma, sıfırlama, tur kaydı, alarm sesi ve tam ekran özellikleri vardır. Ortasında büyük rakamlar bulunan saat kadranı görünümündedir.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#101a2c">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div class="row tabs">
+    <button id="tSw" aria-pressed="true">Kronometre</button>
+    <button id="tCd" aria-pressed="false">Geri sayım</button>
+  </div>
+  <div class="dial">
+    <svg viewBox="0 0 200 200" aria-hidden="true" id="ring"></svg>
+    <div class="time" role="timer"><div><span id="big">00:00</span><small id="ms">.00</small></div></div>
+  </div>
+  <div class="row" id="set" hidden>
+    <label>Saat<input id="h" type="number" min="0" max="99" value="0"></label>
+    <label>Dakika<input id="m" type="number" min="0" max="59" value="5"></label>
+    <label>Saniye<input id="s" type="number" min="0" max="59" value="0"></label>
+  </div>
+  <div class="row" id="presets" hidden>
+    <button data-min="1">1 dk</button><button data-min="5">5 dk</button><button data-min="10">10 dk</button><button data-min="25">25 dk</button>
+  </div>
+  <div class="row">
+    <button id="reset">Sıfırla</button>
+    <button id="go">Başlat</button>
+    <button id="lap">Tur al</button>
+  </div>
+  <ol id="laps"></ol>
+  <button id="csv" hidden>Turları indir (CSV)</button>
+  <div class="row"><button id="full">Tam ekran</button><button id="theme">Temayı değiştir</button></div>
+  <div class="hint">Klavye: Boşluk başlat veya duraklat, L tur al, R sıfırla, F tam ekran</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

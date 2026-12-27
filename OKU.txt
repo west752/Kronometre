@@ -1,0 +1,5 @@
+﻿Hızlı kullanım: index.html dosyasına çift tıklayın.
+
+Uygulama olarak kurmak için (Python gerekir):
+1. baslat.bat dosyasına çift tıklayın (Windows).
+2. Chrome veya Edge adres çubuğundaki "Yükle" simgesine basın.
